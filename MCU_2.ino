@@ -1,10 +1,3 @@
-// PROGRAM DLA MCU (NodeMCU ESP-32S).
-// Tworzy sieć Wi-Fi ze stroną, na której wybiera się obraz z telefonu
-// lub komputera. Odebrany obraz wysyła przewodami do żółtej płytki.
-// Nie wymaga dodatkowych bibliotek. Płytka w Arduino IDE: "ESP32 Dev Module".
-//
-// 1. Połącz telefon lub komputer z siecią MCU-OBRAZY (hasło: obrazy123).
-// 2. Otwórz w przeglądarce http://192.168.4.1
 
 #include <WiFi.h>
 #include <WebServer.h>
@@ -117,10 +110,6 @@ void odbierzZWyswietlacza() {
 }
 
 // ---------- Strona WWW (Wi-Fi) ----------
-
-// Strona, którą MCU pokazuje w przeglądarce.
-// Przeglądarka zmniejsza obraz do wielkości ekranu, zanim go wyśle,
-// dlatego działają też duże zdjęcia z telefonu.
 
 const char STRONA[] PROGMEM = R"HTML(<!DOCTYPE html>
 <html lang="pl">
