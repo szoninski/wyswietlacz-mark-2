@@ -9,8 +9,7 @@ const unsigned long CO_ILE_MS = 1000;
 unsigned long czasWysylki = 0;
 bool bylaOdpowiedz = false;
  
-// TU PÓŹNIEJ WSTAWISZ PRAWDZIWE DANE, np. odczyt czujnika.
-// Na razie jest to licznik, który rośnie o 1.
+
 String odczytajDane() {
   static unsigned long licznik = 0;
   licznik++;
