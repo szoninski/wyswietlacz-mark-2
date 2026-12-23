@@ -1,12 +1,5 @@
 // PROGRAM DLA ŻÓŁTEJ PŁYTKI (ESP32-2432S028).
-// Odbiera dane z MCU i pokazuje je na ekranie.
-// Biblioteka: LovyanGFX. Płytka w Arduino IDE: "ESP32 Dev Module".
-//
-// Linia z danymi wygląda tak: DANE;nazwa;wartosc
-//
-// Dioda RGB z tyłu płytki pokazuje wybrany sterownik ekranu:
-// niebieska = ST7789, czerwona = ILI9341.
-// Krótkie naciśnięcie BOOT zmienia sterownik i zapamiętuje wybór.
+
  
 #include <LovyanGFX.hpp>
 #include <Preferences.h>
@@ -18,7 +11,7 @@ const unsigned int MAX_DLUGOSC_LINII = 80;
  
 const int PIN_PODSWIETLENIE = 21;
 const int PIN_BOOT = 0;
-const int PIN_LED_CZERWONA = 4;             // diody świecą przy stanie LOW
+const int PIN_LED_CZERWONA = 4;             
 const int PIN_LED_ZIELONA = 16;
 const int PIN_LED_NIEBIESKA = 17;
  
