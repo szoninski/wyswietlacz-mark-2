@@ -5,7 +5,7 @@
 #include <esp_rom_crc.h>
 
 const char *NAZWA_SIECI = "MCU-OBRAZY";
-const char *HASLO_SIECI = "obrazy123";       // co najmniej 8 znaków
+const char *HASLO_SIECI = "the_walking_larp";       // co najmniej 8 znaków
 
 // Jeśli MCU ma dołączyć do domowej sieci, wpisz tu jej nazwę i hasło.
 // Adres strony pojawi się wtedy w Monitorze portu.
