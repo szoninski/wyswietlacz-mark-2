@@ -1,17 +1,4 @@
-// PROGRAM DLA ŻÓŁTEJ PŁYTKI (ESP32-2432S028).
-// Odbiera dane z MCU i pokazuje je na ekranie.
-// Biblioteka: LovyanGFX. Płytka w Arduino IDE: "ESP32 Dev Module".
-//
-// Linia z danymi wygląda tak:    DANE;nazwa;wartosc
-// Zapowiedź obrazu wygląda tak:  OBRAZ;rozmiar_w_bajtach;nazwa;suma_kontrolna
-// Pliki PNG i JPG leżą w MCU. Żółta płytka pobiera je po kawałku w trakcie
-// rysowania, dlatego nie potrzebuje karty SD ani miejsca na cały plik.
-//
-// Obraz szerszy niż wyższy jest pokazywany poziomo, a wyższy niż szerszy pionowo.
-//
-// Dioda RGB z tyłu płytki pokazuje wybrany sterownik ekranu:
-// niebieska = ST7789, czerwona = ILI9341.
-// Krótkie naciśnięcie BOOT zmienia sterownik i zapamiętuje wybór.
+
  
 #include <LovyanGFX.hpp>
 #include <Preferences.h>
@@ -55,8 +42,7 @@ struct InfoObrazu {
   int obrotExif = 0;  // o ile ćwierćobrotów w prawo trzeba obrócić zdjęcie z telefonu
 };
  
-// Plik leżący w MCU. Biblioteka graficzna czyta go jak zwykły plik,
-// a potrzebne bloki są pobierane przez UART. Blok kończy się sumą CRC32,
+
 // liczoną od numeru pierwszego bajtu, więc wykrywa też niewłaściwy kawałek pliku.
 struct PlikZMcu : public lgfx::DataWrapper {
   uint32_t rozmiar;
